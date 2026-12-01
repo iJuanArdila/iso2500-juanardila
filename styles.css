@@ -137,7 +137,7 @@ ul + p {
   color: var(--color-white);
   background:
     linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-    url("../images/headerBg.png") center / cover no-repeat;
+    url("images/headerBg.png") center / cover no-repeat;
 }
 
 .nav {
@@ -440,7 +440,7 @@ ol.list {
 .banner--image {
   background:
     linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-    url("../images/bg2.png") center / cover no-repeat;
+    url("images/bg2.png") center / cover no-repeat;
 }
 
 .title-light {
