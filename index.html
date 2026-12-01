@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resumen de la familia de normas ISO/IEC 25000 sobre calidad de software.">
+  <title>ISO/IEC 25000  Calidad de software</title>
+<!--las fuentes del proyrcto-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/2500/styles.css">
+</head>
+<body>
+
+  <!-- Encabezado y portada -->
+  <header class="hero" id="inicio">
+    <div class="container">
+      <nav class="nav">
+        <a class="nav__logo" href="#inicio">
+          <img src="images/Logo.png" alt="Logo del sitio" width="110">
+        </a>
+        <ul class="nav__list">
+          <li><a href="#definicion">Definición</a></li>
+          <li><a href="#divisiones">Divisiones</a></li>
+          <li><a href="#modelos">Modelos</a></li>
+          <li><a href="#aplicacion">Aplicación</a></li>
+          <li><a href="#equipo">Fuentes</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero__content">
+        <div class="hero__text">
+          <h1>ISO/IEC <span class="text-orange">25000</span></h1>
+          <h2>Calidad de los productos de software</h2>
+          <p>
+            La calidad es un aspecto importante en el desarrollo de software, porque permite
+            comprobar si un sistema funciona correctamente y si responde a las necesidades
+            de sus usuarios.
+          </p>
+          <a class="button button--outline" href="#definicion">Conocer más</a>
+        </div>
+
+        <aside class="hero__card">
+          <h3>Datos <span class="text-orange">clave</span></h3>
+          <ul class="facts">
+            <li><strong>SQuaRE</strong> Nombre alterno de la familia</li>
+            <li><strong>2005</strong> Inicio de su publicación</li>
+            <li><strong>6</strong> Divisiones</li>
+            <li><strong>9</strong> Características de calidad del producto</li>
+          </ul>
+          <a class="button button--solid" href="#modelos">Ver modelos</a>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Franja de normas principales -->
+    <section class="strip">
+      <div class="container strip__grid">
+        <div>
+          <h3>Normas principales</h3>
+          <p>Documento de estudio. Instructor: Henry Falla.</p>
+        </div>
+        <ul class="chips">
+          <li>25001</li>
+          <li>25010</li>
+          <li>25012</li>
+          <li>25023</li>
+          <li>25030</li>
+          <li>25040</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pestañas: definición, origen y objetivos -->
+    <section class="section section--gray" id="definicion">
+      <div class="container tabs-section">
+        <div class="tabs">
+          <input type="radio" name="tab" id="tab-1" checked>
+          <input type="radio" name="tab" id="tab-2">
+          <input type="radio" name="tab" id="tab-3">
+
+          <div class="tabs__list">
+            <label for="tab-1">¿Qué es?</label>
+            <label for="tab-2">Origen</label>
+            <label for="tab-3">Objetivos</label>
+          </div>
+
+          <div class="tabs__panels">
+            <article class="tabs__panel tabs__panel--1">
+              <h3>¿Qué es la norma ISO/IEC 25000?</h3>
+              <p>
+                Es una familia de normas internacionales que establece criterios para definir,
+                medir y evaluar la calidad de los productos de software. También se conoce como
+                SQuaRE (System and Software Quality Requirements and Evaluation).
+              </p>
+              <p>
+                Su propósito es ayudar a las organizaciones y a los desarrolladores a crear
+                programas que cumplan las necesidades de los usuarios.
+              </p>
+            </article>
+
+            <article class="tabs__panel tabs__panel--2">
+              <h3>Origen e historia de la norma</h3>
+              <p>
+                Fue desarrollada por la Organización Internacional de Normalización (ISO) y la
+                Comisión Electrotécnica Internacional (IEC). Surgió como evolución de las normas
+                ISO/IEC 9126, relacionada con los modelos de calidad, e ISO/IEC 14598, enfocada
+                en la evaluación.
+              </p>
+              <p>
+                En 2005 comenzó la publicación de la familia. Con el tiempo se ha actualizado
+                para responder a las nuevas necesidades del desarrollo de software.
+              </p>
+            </article>
+
+            <article class="tabs__panel tabs__panel--3">
+              <h3>Objetivos principales</h3>
+              <ol class="list">
+                <li>Definir las características de un software de calidad.</li>
+                <li>Establecer requisitos según las necesidades de los usuarios.</li>
+                <li>Medir el rendimiento y el funcionamiento del producto.</li>
+                <li>Evaluar si el software cumple los requisitos establecidos.</li>
+                <li>Identificar errores y aspectos que necesitan mejoras.</li>
+                <li>Facilitar la comparación entre productos de software.</li>
+                <li>Apoyar la toma de decisiones en el desarrollo y el mantenimiento.</li>
+              </ol>
+            </article>
+          </div>
+        </div>
+
+        <img class="tabs-section__image" src="images/image_right_u255.png" alt="Ilustración de una ciudad con su reflejo">
+      </div>
+    </section>
+
+    <!-- Divisiones de la familia -->
+    <section class="section" id="divisiones">
+      <div class="container split">
+        <img class="split__image" src="images/image2.png" alt="Vista de una ciudad con tejados">
+        <div>
+          <h2 class="title-left">Divisiones de la familia</h2>
+          <p>La familia está organizada en seis divisiones, cada una con una función específica.</p>
+          <ul class="steps">
+            <li><span class="steps__number">1</span><div><strong>2500n · Gestión de la calidad:</strong> organiza y administra los procesos de calidad.</div></li>
+            <li><span class="steps__number">2</span><div><strong>2501n · Modelos de calidad:</strong> define modelos y características.</div></li>
+            <li><span class="steps__number">3</span><div><strong>2502n · Medición de la calidad:</strong> define medidas para conocer la calidad.</div></li>
+            <li><span class="steps__number">4</span><div><strong>2503n · Requisitos de calidad:</strong> establece los requisitos que se deben cumplir.</div></li>
+            <li><span class="steps__number">5</span><div><strong>2504n · Evaluación de la calidad:</strong> proporciona métodos para evaluar.</div></li>
+            <li><span class="steps__number">6</span><div><strong>25050–25099 · Extensiones:</strong> incluye normas complementarias.</div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Normas importantes y diferencias -->
+    <section class="section section--gray">
+      <div class="container split split--reverse">
+        <div>
+          <h2 class="title-left">Normas más importantes</h2>
+          <ul class="list">
+            <li><strong>ISO/IEC 25001:</strong> planificación y gestión de la evaluación.</li>
+            <li><strong>ISO/IEC 25010:</strong> modelo de calidad del producto.</li>
+            <li><strong>ISO/IEC 25012:</strong> modelo de calidad de los datos.</li>
+            <li><strong>ISO/IEC 25023:</strong> medición de la calidad del producto.</li>
+            <li><strong>ISO/IEC 25030:</strong> requisitos de calidad.</li>
+            <li><strong>ISO/IEC 25040:</strong> proceso de evaluación de la calidad.</li>
+          </ul>
+          <p>
+            <strong>25000 frente a 25010:</strong> la primera es la familia completa y funciona
+            como marco general; la segunda pertenece a ella y ofrece una referencia específica
+            para analizar las características de calidad.
+          </p>
+        </div>
+        <img class="split__image" src="images/image3.png" alt="Vista aérea de una ciudad al atardecer">
+      </div>
+    </section>
+
+    <!-- Modelos de calidad: producto y uso -->
+    <section class="section" id="modelos">
+      <div class="container">
+        <h2 class="title-center">Modelo de calidad ISO/IEC 25010</h2>
+        <p class="subtitle">
+          En su edición de 2023 contempla nueve características del producto, que se
+          complementan con la calidad en uso (ISO/IEC 25019).
+        </p>
+
+        <div class="grid-3">
+          <article class="feature">
+            <img src="images/icon2.png" alt="Icono de idea" width="70" height="70">
+            <h3>Funcionamiento y experiencia</h3>
+            <ul class="feature__list">
+              <li><strong>Adecuación funcional:</strong> ofrece las funciones necesarias.</li>
+              <li><strong>Eficiencia del desempeño:</strong> usa bien los recursos.</li>
+              <li><strong>Compatibilidad:</strong> intercambia información con otros sistemas.</li>
+              <li><strong>Capacidad de interacción:</strong> es fácil de comprender y usar.</li>
+              <li><strong>Fiabilidad:</strong> funciona de forma estable.</li>
+            </ul>
+          </article>
+
+          <article class="feature">
+            <img src="images/icon3.png" alt="Icono de teclado" width="70" height="70">
+            <h3>Protección, mantenimiento y adaptación</h3>
+            <ul class="feature__list">
+              <li><strong>Seguridad:</strong> protege la información y evita accesos no autorizados.</li>
+              <li><strong>Mantenibilidad:</strong> facilita corregir y actualizar el software.</li>
+              <li><strong>Flexibilidad:</strong> permite adaptarse a distintos entornos.</li>
+              <li><strong>Seguridad operacional:</strong> evita riesgos para personas, bienes o entorno.</li>
+            </ul>
+          </article>
+
+          <article class="feature">
+            <img src="images/icon4.png" alt="Icono de rayo" width="70" height="70">
+            <h3>Calidad en uso (ISO/IEC 25019)</h3>
+            <ul class="feature__list">
+              <li><strong>Efectividad:</strong> permite lograr los objetivos.</li>
+              <li><strong>Eficiencia:</strong> aprovecha el tiempo y los recursos.</li>
+              <li><strong>Satisfacción:</strong> la experiencia cumple las expectativas.</li>
+              <li><strong>Ausencia de riesgo:</strong> reduce los riesgos de uso.</li>
+              <li><strong>Cobertura del contexto:</strong> funciona en distintas situaciones.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calidad de los datos -->
+    <section class="section section--gray">
+      <div class="container">
+        <h2 class="title-center">Calidad de los datos: ISO/IEC 25012</h2>
+        <p class="subtitle">Modelo para evaluar la calidad de los datos que utiliza un sistema informático.</p>
+
+        <div class="grid-4">
+          <article class="bubble"><h3>Exactitud</h3><p>Los datos representan correctamente la realidad.</p></article>
+          <article class="bubble"><h3>Completitud</h3><p>Contienen toda la información necesaria.</p></article>
+          <article class="bubble"><h3>Consistencia</h3><p>No presentan contradicciones.</p></article>
+          <article class="bubble"><h3>Credibilidad</h3><p>La información es confiable.</p></article>
+          <article class="bubble"><h3>Actualidad</h3><p>Los datos se encuentran actualizados.</p></article>
+          <article class="bubble"><h3>Accesibilidad</h3><p>Pueden consultarse cuando se necesitan.</p></article>
+          <article class="bubble"><h3>Trazabilidad</h3><p>Es posible conocer su origen y modificaciones.</p></article>
+          <article class="bubble"><h3>Comprensibilidad</h3><p>La información se interpreta fácilmente.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo se aplica -->
+    <section class="banner" id="aplicacion">
+      <div class="container">
+        <h2 class="title-center title-light">¿Cómo se aplica la norma?</h2>
+        <ol class="grid-3 process">
+          <li><strong>1. Identificar las necesidades</strong> Conocer qué esperan los usuarios del sistema.</li>
+          <li><strong>2. Establecer los requisitos</strong> Definir las funciones y condiciones del producto.</li>
+          <li><strong>3. Seleccionar las características</strong> Decidir qué aspectos se evaluarán.</li>
+          <li><strong>4. Realizar las mediciones</strong> Usar indicadores y pruebas para obtener resultados.</li>
+          <li><strong>5. Evaluar los resultados</strong> Comprobar si se cumplen los requisitos.</li>
+          <li><strong>6. Implementar mejoras</strong> Corregir los problemas y volver a evaluar.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Ejemplo, ventajas y desafíos -->
+    <section class="section section--gray">
+      <div class="container">
+        <h2 class="title-center">Ejemplo práctico, ventajas y desafíos</h2>
+        <p class="subtitle">
+          Ejemplo: una plataforma educativa donde los estudiantes consultan notas, realizan
+          matrículas y descargan certificados.
+        </p>
+
+        <div class="grid-3 plans">
+          <article class="plan">
+            <header class="plan__header">
+              <h3>Ventajas</h3>
+              <p class="plan__number">4</p>
+            </header>
+            <ul class="plan__list">
+              <li>Mejora la calidad del software</li>
+              <li>Ayuda a detectar errores</li>
+              <li>Facilita la evaluación del producto</li>
+              <li>Aumenta la confianza de los usuarios</li>
+            </ul>
+          </article>
+
+          <article class="plan plan--featured">
+            <header class="plan__header">
+              <h3>Plataforma educativa</h3>
+              <p class="plan__number">6</p>
+              <p class="plan__tag">Características a revisar</p>
+            </header>
+            <ul class="plan__list">
+              <li>Adecuación funcional</li>
+              <li>Eficiencia</li>
+              <li>Compatibilidad</li>
+              <li>Seguridad</li>
+              <li>Capacidad de interacción</li>
+              <li>Fiabilidad</li>
+            </ul>
+          </article>
+
+          <article class="plan">
+            <header class="plan__header">
+              <h3>Desafíos</h3>
+              <p class="plan__number">4</p>
+            </header>
+            <ul class="plan__list">
+              <li>Requiere tiempo y planificación</li>
+              <li>Puede generar costos adicionales</li>
+              <li>Necesita personal capacitado</li>
+              <li>Exige establecer medidas adecuadas</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conclusión -->
+    <section class="banner banner--image">
+      <div class="container">
+        <h2 class="title-center title-light">Conclusión</h2>
+        <p class="banner__text">
+          La familia ISO/IEC 25000 proporciona criterios para definir, medir y evaluar la
+          calidad de los productos de software. Su aplicación permite identificar problemas,
+          mejorar el funcionamiento de los sistemas y garantizar que respondan a las
+          necesidades de los usuarios.
+        </p>
+      </div>
+    </section>
+
+    <!-- Fuentes -->
+    <section class="section" id="equipo">
+      <div class="container">
+        <h2 class="title-center">Fuentes de consulta</h2>
+        <p class="subtitle">Instructor: Henry Falla</p>
+
+        <div class="sources-grid">
+          <article class="source-card">
+            <h3>Organización Internacional de Normalización (ISO)</h3>
+          </article>
+          <article class="source-card">
+            <h3>Comisión Electrotécnica Internacional (IEC)</h3>
+          </article>
+          <article class="source-card">
+            <h3>Documentación de la familia ISO/IEC 25000</h3>
+          </article>
+          <article class="source-card">
+            <h3>Normas ISO/IEC 25010, 25012, 25019 y 25040</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>ISO/IEC 25000 · Documento de estudio · Instructor: Henry Falla</p>
+  </footer>
+
+</body>
+</html>
